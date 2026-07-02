@@ -220,7 +220,7 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
 #### Step 1 — Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/multi-agent-travel-booking.git
+git clone https://github.com/Teddy-GH/multi-agent-travel-booking
 cd multi-agent-travel-booking
 ```
 
@@ -269,10 +269,10 @@ Wait for: `Local: http://localhost:5173`
 
 ```bash
 # Clone via HTTPS
-git clone https://github.com/yourusername/multi-agent-travel-booking.git
+git clone https://github.com/Teddy-GH/multi-agent-travel-booking
 
 # Or clone via SSH (if configured)
-git clone git@github.com:yourusername/multi-agent-travel-booking.git
+git clone https://github.com/Teddy-GH/multi-agent-travel-booking
 
 # Navigate to project directory
 cd multi-agent-travel-booking
