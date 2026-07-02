@@ -7,7 +7,7 @@ export default function Header() {
       <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
         <Link to="/" className="flex items-center gap-2 text-brand-700 font-bold text-xl tracking-tight">
           <Plane className="w-6 h-6 text-brand-600" />
-          <span>Internova <span className="text-accent-500">Travel</span></span>
+          <span>Inspire</span>
         </Link>
         <nav className="flex items-center gap-6 text-sm font-medium text-slate-600">
           <Link to="/" className="hover:text-brand-600 transition-colors">Search</Link>

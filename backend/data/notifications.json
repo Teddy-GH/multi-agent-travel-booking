@@ -79,6 +79,46 @@
       "body": "Dear Alex Johnson,\n\nYour travel booking has been confirmed!\n\nBooking ID   : A3392C58\nType         : Flight\nReference    : FL009\nTotal Cost   : USD 820.0\nBooked At    : 2026-07-02T13:44:23.261311\n\nThank you for using Internova Travel.\nSafe travels!\n\n\u2013 Internova Travel Team",
       "sent_at": "2026-07-02 13:44:23.286770",
       "status": "simulated"
+    },
+    {
+      "notification_id": "DF8770CC",
+      "booking_id": "D2536FF5",
+      "traveler_id": "USR001",
+      "traveler_email": "alex.johnson@internova.ai",
+      "subject": "Booking Confirmation \u2013 Flight [D2536FF5]",
+      "body": "Dear Alex Johnson,\n\nYour travel booking has been confirmed!\n\nBooking ID   : D2536FF5\nType         : Flight\nReference    : FL007\nTotal Cost   : USD 890.0\nBooked At    : 2026-07-02T14:05:08.327884\n\nThank you for using Internova Travel.\nSafe travels!\n\n\u2013 Internova Travel Team",
+      "sent_at": "2026-07-02 14:05:08.333696",
+      "status": "simulated"
+    },
+    {
+      "notification_id": "2103F68B",
+      "booking_id": "4E8B1E0D",
+      "traveler_id": "USR001",
+      "traveler_email": "alex.johnson@internova.ai",
+      "subject": "Booking Confirmation \u2013 Flight [4E8B1E0D]",
+      "body": "Dear Alex Johnson,\n\nYour travel booking has been confirmed!\n\nBooking ID   : 4E8B1E0D\nType         : Flight\nReference    : FL004\nTotal Cost   : USD 520.0\nBooked At    : 2026-07-02T14:06:31.214347\n\nThank you for using Internova Travel.\nSafe travels!\n\n\u2013 Internova Travel Team",
+      "sent_at": "2026-07-02 14:06:31.231120",
+      "status": "simulated"
+    },
+    {
+      "notification_id": "E48290B1",
+      "booking_id": "C7F6285E",
+      "traveler_id": "USR001",
+      "traveler_email": "alex.johnson@internova.ai",
+      "subject": "Booking Confirmation \u2013 Flight [C7F6285E]",
+      "body": "Dear Alex Johnson,\n\nYour travel booking has been confirmed!\n\nBooking ID   : C7F6285E\nType         : Flight\nReference    : FL004\nTotal Cost   : USD 520.0\nBooked At    : 2026-07-02T14:08:16.588238\n\nThank you for using Internova Travel.\nSafe travels!\n\n\u2013 Internova Travel Team",
+      "sent_at": "2026-07-02 14:08:16.603123",
+      "status": "simulated"
+    },
+    {
+      "notification_id": "BE74EC4D",
+      "booking_id": "52E9434B",
+      "traveler_id": "USR001",
+      "traveler_email": "alex.johnson@internova.ai",
+      "subject": "Booking Confirmation \u2013 Flight [52E9434B]",
+      "body": "Dear Alex Johnson,\n\nYour travel booking has been confirmed!\n\nBooking ID   : 52E9434B\nType         : Flight\nReference    : FL004\nTotal Cost   : USD 520.0\nBooked At    : 2026-07-02T14:08:59.276936\n\nThank you for using Internova Travel.\nSafe travels!\n\n\u2013 Internova Travel Team",
+      "sent_at": "2026-07-02 14:08:59.343494",
+      "status": "simulated"
     }
   ]
 }

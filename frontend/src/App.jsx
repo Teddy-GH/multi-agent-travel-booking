@@ -25,7 +25,7 @@ export default function App() {
         {/* Topbar */}
         <div className="topbar">
           <h2 style={{ fontSize: 16, fontWeight: 600, color: 'var(--text)' }}>
-            {PAGE_TITLES[pathname] || 'Internova Travel'}
+            {PAGE_TITLES[pathname] || 'Inspire'}
           </h2>
           <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
             <button style={{ background: 'none', border: 'none', cursor: 'pointer', color: 'var(--text-muted)', padding: 6 }}>

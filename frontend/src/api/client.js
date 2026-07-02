@@ -1,6 +1,10 @@
 import axios from 'axios'
 
-const api = axios.create({ baseURL: '/api', timeout: 15000 })
+const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:8000'
+const api = axios.create({
+  baseURL: `${API_URL}/api`,
+  timeout: 15000,
+})
 
 export const searchTravel = (payload) => api.post('/search', payload)
 export const bookTravel   = (payload) => api.post('/book', payload)

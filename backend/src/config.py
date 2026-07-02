@@ -8,10 +8,17 @@ class Settings(BaseSettings):
     APP_PORT: int = 8000
     DATA_DIR: str = "./data"
     LOG_LEVEL: str = "INFO"
+    FRONTEND_URLS: str = "http://localhost:5173,http://localhost:3000"
+    API_BASE_URL: str = "http://localhost:8000"
 
     @property
     def data_path(self) -> Path:
         return Path(self.DATA_DIR)
+
+    @property
+    def cors_origins(self) -> list:
+        """Parse FRONTEND_URLS into list of CORS origins."""
+        return [url.strip() for url in self.FRONTEND_URLS.split(",")]
 
     model_config = {"env_file": ".env", "extra": "ignore"}
 

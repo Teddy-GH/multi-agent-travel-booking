@@ -95,6 +95,54 @@
       "confirmed_price": 820.0,
       "currency": "USD",
       "created_at": "2026-07-02 13:44:23.263245"
+    },
+    {
+      "itinerary_id": "EC1E4028",
+      "booking_id": "D2536FF5",
+      "trace_id": "2E5D0950",
+      "traveler_id": "USR001",
+      "item_type": "flight",
+      "item_id": "FL007",
+      "item_summary": "Japan Airlines JL006 \u2013 JFK \u2192 NRT",
+      "confirmed_price": 890.0,
+      "currency": "USD",
+      "created_at": "2026-07-02 14:05:08.330108"
+    },
+    {
+      "itinerary_id": "F915092C",
+      "booking_id": "4E8B1E0D",
+      "trace_id": "13817BE8",
+      "traveler_id": "USR001",
+      "item_type": "flight",
+      "item_id": "FL004",
+      "item_summary": "Air France AF011 \u2013 JFK \u2192 CDG",
+      "confirmed_price": 520.0,
+      "currency": "USD",
+      "created_at": "2026-07-02 14:06:31.222479"
+    },
+    {
+      "itinerary_id": "BDF006BB",
+      "booking_id": "C7F6285E",
+      "trace_id": "13817BE8",
+      "traveler_id": "USR001",
+      "item_type": "flight",
+      "item_id": "FL004",
+      "item_summary": "Air France AF011 \u2013 JFK \u2192 CDG",
+      "confirmed_price": 520.0,
+      "currency": "USD",
+      "created_at": "2026-07-02 14:08:16.592525"
+    },
+    {
+      "itinerary_id": "E455AEE4",
+      "booking_id": "52E9434B",
+      "trace_id": "C67C2C10",
+      "traveler_id": "USR001",
+      "item_type": "flight",
+      "item_id": "FL004",
+      "item_summary": "Air France AF011 \u2013 JFK \u2192 CDG",
+      "confirmed_price": 520.0,
+      "currency": "USD",
+      "created_at": "2026-07-02 14:08:59.283853"
     }
   ]
 }

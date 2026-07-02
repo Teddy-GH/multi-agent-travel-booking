@@ -1,4 +1,4 @@
-# Internova Travel — Multi-Agent AI Travel Planner
+# Inspire — Multi-Agent AI Travel Planner
 
 A full-stack travel booking application powered by a **multi-agent AI pipeline**. Users search for flights, hotels, and car rentals across 20+ global destinations. Every request is handled by a chain of specialized LangChain agents that coordinate in real-time, with the agent pipeline visible live in the UI.
 
@@ -197,40 +197,251 @@ multi-agent-travel-planner/
 ## Getting Started
 
 ### Prerequisites
-- Python ≥ 3.10
-- Node.js ≥ 18
-- [uv](https://docs.astral.sh/uv/) (fast Python package manager)
 
-### 1 — Clone the repository
+Verify you have the required tools installed:
+
 ```bash
-git clone <repo-url>
-cd multi-agent-travel-planner
+# Check Python version (≥ 3.10)
+python --version
+
+# Check Node.js version (≥ 18)
+node --version
+
+# Install uv (Python package manager)
+# Windows
+irm https://astral.sh/uv/install.ps1 | iex
+
+# macOS / Linux
+curl -LsSf https://astral.sh/uv/install.sh | sh
 ```
 
-### 2 — Run the backend
-```bat
+### Quick Start (5 minutes)
+
+#### Step 1 — Clone the repository
+
+```bash
+git clone https://github.com/yourusername/multi-agent-travel-booking.git
+cd multi-agent-travel-booking
+```
+
+#### Step 2 — Start the backend
+
+**Windows (via batch file):**
+```bash
 run_backend.bat
 ```
-Or manually:
+
+**macOS / Linux (manual):**
 ```bash
 cd backend
 uv sync
 uv run uvicorn src.main:app --host 0.0.0.0 --port 8000 --reload
 ```
-API available at `http://localhost:8000`  
-Interactive docs at `http://localhost:8000/docs`
 
-### 3 — Run the frontend
-```bat
+Wait for: `Uvicorn running on http://0.0.0.0:8000`
+
+✓ Backend API: http://localhost:8000  
+✓ API Docs: http://localhost:8000/docs
+
+#### Step 3 — Start the frontend (in a new terminal)
+
+**Windows (via batch file):**
+```bash
 run_frontend.bat
 ```
-Or manually:
+
+**macOS / Linux (manual):**
 ```bash
 cd frontend
 npm install
 npm run dev
 ```
-App available at `http://localhost:5173`
+
+Wait for: `Local: http://localhost:5173`
+
+✓ App ready at: http://localhost:5173
+
+---
+
+### Full Setup Instructions
+
+#### 1. Clone the repository
+
+```bash
+# Clone via HTTPS
+git clone https://github.com/yourusername/multi-agent-travel-booking.git
+
+# Or clone via SSH (if configured)
+git clone git@github.com:yourusername/multi-agent-travel-booking.git
+
+# Navigate to project directory
+cd multi-agent-travel-booking
+```
+
+#### 2. Backend Setup
+
+Navigate to backend directory:
+```bash
+cd backend
+```
+
+Sync Python dependencies using `uv`:
+```bash
+uv sync
+```
+
+This will:
+- Create a virtual environment
+- Install all dependencies from `requirements.txt`
+- Cache packages for faster future installs
+
+#### 3. Run the Backend
+
+**Using batch file (Windows):**
+```bash
+# From project root
+run_backend.bat
+```
+
+**Manual command (all platforms):**
+```bash
+# From backend directory
+uv run uvicorn src.main:app --host 0.0.0.0 --port 8000 --reload
+```
+
+**Expected output:**
+```
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     Started server process [1234]
+INFO:     Application startup complete
+```
+
+**Verify backend is running:**
+```bash
+# In another terminal
+curl http://localhost:8000/health
+# Should return: {"status":"ok","service":"Inspire Travel API"}
+```
+
+Backend is now serving at:
+- **API Base**: http://localhost:8000
+- **Interactive Docs**: http://localhost:8000/docs (Swagger UI)
+- **Alternative Docs**: http://localhost:8000/redoc (ReDoc)
+
+#### 4. Frontend Setup
+
+Open a **new terminal** and navigate to frontend:
+```bash
+cd frontend
+```
+
+Install Node.js dependencies:
+```bash
+npm install
+```
+
+#### 5. Run the Frontend
+
+**Using batch file (Windows):**
+```bash
+# From project root
+run_frontend.bat
+```
+
+**Manual command (all platforms):**
+```bash
+# From frontend directory
+npm run dev
+```
+
+**Expected output:**
+```
+Local:        http://localhost:5173/
+Press q to quit
+```
+
+Open your browser and navigate to: **http://localhost:5173**
+
+✓ You should see the Inspire Travel Booking interface!
+
+---
+
+### Verification Checklist
+
+After starting both services, verify everything works:
+
+- [ ] Backend running at http://localhost:8000
+- [ ] `/health` endpoint responds with `{"status":"ok",...}`
+- [ ] Frontend accessible at http://localhost:5173
+- [ ] Can see the Inspire branding and dashboard
+- [ ] Search page loads without errors
+- [ ] Can search for flights/hotels/cars
+- [ ] Agent Pipeline panel shows in the sidebar
+
+---
+
+### Environment Variables
+
+Configure API endpoints and CORS settings using environment files:
+
+**Backend configuration** (`backend/.env`):
+```bash
+APP_ENV=development
+APP_PORT=8000
+FRONTEND_URLS=http://localhost:5173,http://localhost:3000
+API_BASE_URL=http://localhost:8000
+```
+
+**Frontend configuration** (`frontend/.env`):
+```bash
+VITE_API_URL=http://localhost:8000
+```
+
+See [ENV_SETUP.md](ENV_SETUP.md) for detailed environment variable documentation.
+
+---
+
+### Troubleshooting
+
+#### "Port 8000 is already in use"
+```bash
+# macOS/Linux - kill process on port 8000
+lsof -ti:8000 | xargs kill -9
+
+# Windows - kill process on port 8000
+netstat -ano | findstr :8000
+taskkill /PID <PID> /F
+```
+
+#### "Port 5173 is already in use"
+Change the frontend port:
+```bash
+npm run dev -- --port 5174
+```
+
+#### "Module not found" errors in backend
+Ensure Python environment is activated:
+```bash
+cd backend
+uv sync          # Reinstall dependencies
+uv run python -m pip check  # Verify installation
+```
+
+#### "Cannot find module" errors in frontend
+Clear node_modules and reinstall:
+```bash
+cd frontend
+rm -rf node_modules package-lock.json
+npm install
+npm run dev
+```
+
+#### CORS errors when frontend calls backend
+Check `FRONTEND_URLS` in `backend/.env` includes your frontend URL:
+```bash
+# If frontend is on http://localhost:5173
+FRONTEND_URLS=http://localhost:5173
+```
 
 ---
 

@@ -78,17 +78,49 @@ export default function ChatBot() {
 
       if (!bookResponse.ok) throw new Error('Booking failed')
       const bookData = await bookResponse.json()
+      const decision = bookData.result?.decision
+      const service = bookData.result?.service
 
-      const resultMsg = bookData.result?.decision?.approved 
-        ? `✅ **Booking Confirmed!** Your ${itemType} is booked for $${itemPrice}.`
-        : `⚠️ **Booking Review Required** - Policy check in progress. You may need manager approval.`
-
-      const botMsg = {
-        id: Date.now() + 1,
-        type: 'bot',
-        text: resultMsg
+      if (decision?.approved && service) {
+        // Approved - show formatted confirmation
+        const botMsg = {
+          id: Date.now() + 1,
+          type: 'bot',
+          components: [{
+            type: 'confirmation',
+            data: {
+              bookingId: decision.booking_id,
+              itemType: itemType,
+              itemId: decision.item_id,
+              price: decision.confirmed_price,
+              currency: decision.currency,
+              priceChanged: decision.price_changed,
+              originalPrice: decision.original_price,
+              newPrice: decision.new_price,
+              itineraryId: service.itinerary?.itinerary_id,
+              itinerarySummary: service.itinerary?.summary
+            }
+          }]
+        }
+        setMessages(prev => [...prev, botMsg])
+      } else {
+        // Denied - show reason and violations
+        const reason = decision?.denial_reason || 'Policy violation detected'
+        const violations = decision?.policy_violations || []
+        
+        let violationText = ''
+        if (Array.isArray(violations) && violations.length > 0) {
+          violationText = '\n\nViolations:\n' + violations.map(v => `• ${v}`).join('\n')
+        }
+        
+        const resultMsg = `❌ **Booking Denied**\n\nReason: ${reason}${violationText}\n\nPlease contact your manager for override.`
+        const botMsg = {
+          id: Date.now() + 1,
+          type: 'bot',
+          text: resultMsg
+        }
+        setMessages(prev => [...prev, botMsg])
       }
-      setMessages(prev => [...prev, botMsg])
     } catch (error) {
       const errorMessage = {
         id: Date.now() + 1,
