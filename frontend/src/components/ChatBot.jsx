@@ -265,6 +265,72 @@ export default function ChatBot() {
       )
     }
 
+    // Confirmation component
+    if (msg.components?.length === 1 && msg.components[0].type === 'confirmation') {
+      const data = msg.components[0].data
+      return (
+        <div style={{
+          maxWidth: '85%',
+          borderLeft: '4px solid var(--success)',
+          borderRadius: 8,
+          padding: '12px 14px',
+          background: 'var(--surface)',
+          border: '1px solid var(--border)',
+        }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 10 }}>
+            <div style={{ fontSize: 20 }}>✅</div>
+            <div>
+              <div style={{ fontWeight: 700, fontSize: 13, color: 'var(--text)' }}>Booking Confirmed!</div>
+              <div style={{ fontSize: 11, color: 'var(--success)' }}>Your trip has been booked successfully</div>
+            </div>
+          </div>
+          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 8, fontSize: 11 }}>
+            <div style={{ background: 'var(--bg)', padding: '8px', borderRadius: 6 }}>
+              <div style={{ color: 'var(--text-muted)', fontSize: 10, marginBottom: 2 }}>Booking ID</div>
+              <div style={{ fontWeight: 700, color: 'var(--primary)', fontFamily: 'monospace' }}>{data.bookingId}</div>
+            </div>
+            <div style={{ background: 'var(--bg)', padding: '8px', borderRadius: 6 }}>
+              <div style={{ color: 'var(--text-muted)', fontSize: 10, marginBottom: 2 }}>Total Cost</div>
+              <div style={{ fontWeight: 700, color: 'var(--text)' }}>${data.price?.toLocaleString()}</div>
+            </div>
+            <div style={{ background: 'var(--bg)', padding: '8px', borderRadius: 6 }}>
+              <div style={{ color: 'var(--text-muted)', fontSize: 10, marginBottom: 2 }}>Type</div>
+              <div style={{ fontWeight: 700, color: 'var(--text)', textTransform: 'capitalize' }}>{data.itemType}</div>
+            </div>
+            <div style={{ background: 'var(--bg)', padding: '8px', borderRadius: 6 }}>
+              <div style={{ color: 'var(--text-muted)', fontSize: 10, marginBottom: 2 }}>Reference</div>
+              <div style={{ fontWeight: 700, color: 'var(--text)', fontFamily: 'monospace' }}>{data.itemId}</div>
+            </div>
+          </div>
+          {data.priceChanged && (
+            <div style={{
+              background: 'var(--warning-bg)',
+              border: '1px solid #f5d78e',
+              borderRadius: 6,
+              padding: '8px 10px',
+              marginTop: 8,
+              fontSize: 11,
+            }}>
+              <strong>⚠️ Price updated:</strong> ${data.originalPrice} → ${data.newPrice}
+            </div>
+          )}
+          {data.itinerarySummary && (
+            <div style={{
+              background: 'var(--bg)',
+              borderRadius: 6,
+              padding: '8px 10px',
+              marginTop: 8,
+              fontSize: 11,
+            }}>
+              <div style={{ color: 'var(--text-muted)', fontSize: 10, marginBottom: 2 }}>📍 Itinerary</div>
+              <div style={{ color: 'var(--text)' }}>{data.itinerarySummary}</div>
+              <div style={{ fontSize: 9, fontFamily: 'monospace', color: 'var(--text-muted)', marginTop: 4 }}>ID: {data.itineraryId}</div>
+            </div>
+          )}
+        </div>
+      )
+    }
+
     if (msg.components) {
       return (
         <div style={{ display: 'flex', flexDirection: 'column', gap: 12, maxWidth: '85%' }}>
