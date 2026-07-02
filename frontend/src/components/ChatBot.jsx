@@ -78,8 +78,14 @@ export default function ChatBot() {
 
       if (!bookResponse.ok) throw new Error('Booking failed')
       const bookData = await bookResponse.json()
-      const decision = bookData.result?.decision
-      const service = bookData.result?.service
+      
+      // Note: /api/book returns {decision, service, traces} directly, not wrapped in "result"
+      const decision = bookData.decision
+      const service = bookData.service
+
+      console.log('Full book response:', bookData)
+      console.log('Decision object:', decision)
+      console.log('Policy violations:', decision?.policy_violations)
 
       if (decision?.approved && service) {
         // Approved - show formatted confirmation
@@ -108,9 +114,14 @@ export default function ChatBot() {
         const reason = decision?.denial_reason || 'Policy violation detected'
         const violations = decision?.policy_violations || []
         
+        console.log('Violations array:', violations)
+        console.log('Full decision object:', JSON.stringify(decision, null, 2))
+        
         let violationText = ''
         if (Array.isArray(violations) && violations.length > 0) {
           violationText = '\n\nViolations:\n' + violations.map(v => `• ${v}`).join('\n')
+        } else {
+          console.warn('No violations found in decision object')
         }
         
         const resultMsg = `❌ **Booking Denied**\n\nReason: ${reason}${violationText}\n\nPlease contact your manager for override.`

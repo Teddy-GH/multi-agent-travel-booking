@@ -143,6 +143,42 @@
       "confirmed_price": 520.0,
       "currency": "USD",
       "created_at": "2026-07-02 14:08:59.283853"
+    },
+    {
+      "itinerary_id": "504E0B27",
+      "booking_id": "F2823FC8",
+      "trace_id": "13817BE8",
+      "traveler_id": "USR001",
+      "item_type": "flight",
+      "item_id": "FL004",
+      "item_summary": "Air France AF011 \u2013 JFK \u2192 CDG",
+      "confirmed_price": 520.0,
+      "currency": "USD",
+      "created_at": "2026-07-02 14:12:13.563798"
+    },
+    {
+      "itinerary_id": "21F1061B",
+      "booking_id": "07F24049",
+      "trace_id": "4F6AB112",
+      "traveler_id": "USR001",
+      "item_type": "flight",
+      "item_id": "FL020",
+      "item_summary": "Lufthansa LH404 \u2013 JFK \u2192 FCO",
+      "confirmed_price": 550.0,
+      "currency": "USD",
+      "created_at": "2026-07-02 14:12:39.033854"
+    },
+    {
+      "itinerary_id": "ACB28FDE",
+      "booking_id": "7B1556C6",
+      "trace_id": "583814CC",
+      "traveler_id": "USR001",
+      "item_type": "flight",
+      "item_id": "FL004",
+      "item_summary": "Air France AF011 \u2013 JFK \u2192 CDG",
+      "confirmed_price": 520.0,
+      "currency": "USD",
+      "created_at": "2026-07-02 14:17:46.854399"
     }
   ]
 }

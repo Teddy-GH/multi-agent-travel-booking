@@ -119,6 +119,36 @@
       "body": "Dear Alex Johnson,\n\nYour travel booking has been confirmed!\n\nBooking ID   : 52E9434B\nType         : Flight\nReference    : FL004\nTotal Cost   : USD 520.0\nBooked At    : 2026-07-02T14:08:59.276936\n\nThank you for using Internova Travel.\nSafe travels!\n\n\u2013 Internova Travel Team",
       "sent_at": "2026-07-02 14:08:59.343494",
       "status": "simulated"
+    },
+    {
+      "notification_id": "DB743C93",
+      "booking_id": "F2823FC8",
+      "traveler_id": "USR001",
+      "traveler_email": "alex.johnson@internova.ai",
+      "subject": "Booking Confirmation \u2013 Flight [F2823FC8]",
+      "body": "Dear Alex Johnson,\n\nYour travel booking has been confirmed!\n\nBooking ID   : F2823FC8\nType         : Flight\nReference    : FL004\nTotal Cost   : USD 520.0\nBooked At    : 2026-07-02T14:12:13.560732\n\nThank you for using Internova Travel.\nSafe travels!\n\n\u2013 Internova Travel Team",
+      "sent_at": "2026-07-02 14:12:13.569787",
+      "status": "simulated"
+    },
+    {
+      "notification_id": "52B21DC1",
+      "booking_id": "07F24049",
+      "traveler_id": "USR001",
+      "traveler_email": "alex.johnson@internova.ai",
+      "subject": "Booking Confirmation \u2013 Flight [07F24049]",
+      "body": "Dear Alex Johnson,\n\nYour travel booking has been confirmed!\n\nBooking ID   : 07F24049\nType         : Flight\nReference    : FL020\nTotal Cost   : USD 550.0\nBooked At    : 2026-07-02T14:12:39.029259\n\nThank you for using Internova Travel.\nSafe travels!\n\n\u2013 Internova Travel Team",
+      "sent_at": "2026-07-02 14:12:39.070390",
+      "status": "simulated"
+    },
+    {
+      "notification_id": "665071CF",
+      "booking_id": "7B1556C6",
+      "traveler_id": "USR001",
+      "traveler_email": "alex.johnson@internova.ai",
+      "subject": "Booking Confirmation \u2013 Flight [7B1556C6]",
+      "body": "Dear Alex Johnson,\n\nYour travel booking has been confirmed!\n\nBooking ID   : 7B1556C6\nType         : Flight\nReference    : FL004\nTotal Cost   : USD 520.0\nBooked At    : 2026-07-02T14:17:46.851435\n\nThank you for using Internova Travel.\nSafe travels!\n\n\u2013 Internova Travel Team",
+      "sent_at": "2026-07-02 14:17:46.859022",
+      "status": "simulated"
     }
   ]
 }
