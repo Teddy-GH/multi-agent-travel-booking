@@ -1,0 +1,84 @@
+{
+  "notifications": [
+    {
+      "notification_id": "141BD0E3",
+      "booking_id": "6DB8E5F9",
+      "traveler_id": "USR001",
+      "traveler_email": "alex.johnson@internova.ai",
+      "subject": "Booking Confirmation \u2013 Flight [6DB8E5F9]",
+      "body": "Dear Alex Johnson,\n\nYour travel booking has been confirmed!\n\nBooking ID   : 6DB8E5F9\nType         : Flight\nReference    : FL001\nTotal Cost   : USD 780.0\nBooked At    : 2026-07-01T20:23:42.832344\n\nThank you for using Internova Travel.\nSafe travels!\n\n\u2013 Internova Travel Team",
+      "sent_at": "2026-07-01 20:23:42.846642",
+      "status": "simulated"
+    },
+    {
+      "notification_id": "CE72079D",
+      "booking_id": "2FD57068",
+      "traveler_id": "USR001",
+      "traveler_email": "alex.johnson@internova.ai",
+      "subject": "Booking Confirmation \u2013 Flight [2FD57068]",
+      "body": "Dear Alex Johnson,\n\nYour travel booking has been confirmed!\n\nBooking ID   : 2FD57068\nType         : Flight\nReference    : FL004\nTotal Cost   : USD 520.0\nBooked At    : 2026-07-02T13:29:35.643816\n\nThank you for using Internova Travel.\nSafe travels!\n\n\u2013 Internova Travel Team",
+      "sent_at": "2026-07-02 13:29:35.652372",
+      "status": "simulated"
+    },
+    {
+      "notification_id": "2A1EAAAD",
+      "booking_id": "DEFA9626",
+      "traveler_id": "USR001",
+      "traveler_email": "alex.johnson@internova.ai",
+      "subject": "Booking Confirmation \u2013 Car Rental [DEFA9626]",
+      "body": "Dear Alex Johnson,\n\nYour travel booking has been confirmed!\n\nBooking ID   : DEFA9626\nType         : Car Rental\nReference    : CR004\nTotal Cost   : USD 275.0\nBooked At    : 2026-07-02T13:30:56.907384\n\nThank you for using Internova Travel.\nSafe travels!\n\n\u2013 Internova Travel Team",
+      "sent_at": "2026-07-02 13:30:56.949291",
+      "status": "simulated"
+    },
+    {
+      "notification_id": "656D1EC3",
+      "booking_id": "EF1A2FB3",
+      "traveler_id": "USR001",
+      "traveler_email": "alex.johnson@internova.ai",
+      "subject": "Booking Confirmation \u2013 Hotel Stay [EF1A2FB3]",
+      "body": "Dear Alex Johnson,\n\nYour travel booking has been confirmed!\n\nBooking ID   : EF1A2FB3\nType         : Hotel Stay\nReference    : HT008\nTotal Cost   : USD 650.0\nBooked At    : 2026-07-02T13:43:09.674343\n\nThank you for using Internova Travel.\nSafe travels!\n\n\u2013 Internova Travel Team",
+      "sent_at": "2026-07-02 13:43:09.680360",
+      "status": "simulated"
+    },
+    {
+      "notification_id": "53008D50",
+      "booking_id": "1B1E2FA6",
+      "traveler_id": "USR001",
+      "traveler_email": "alex.johnson@internova.ai",
+      "subject": "Booking Confirmation \u2013 Car Rental [1B1E2FA6]",
+      "body": "Dear Alex Johnson,\n\nYour travel booking has been confirmed!\n\nBooking ID   : 1B1E2FA6\nType         : Car Rental\nReference    : CR006\nTotal Cost   : USD 300.0\nBooked At    : 2026-07-02T13:43:19.535391\n\nThank you for using Internova Travel.\nSafe travels!\n\n\u2013 Internova Travel Team",
+      "sent_at": "2026-07-02 13:43:19.559991",
+      "status": "simulated"
+    },
+    {
+      "notification_id": "20F48A90",
+      "booking_id": "2DC84AED",
+      "traveler_id": "USR001",
+      "traveler_email": "alex.johnson@internova.ai",
+      "subject": "Booking Confirmation \u2013 Flight [2DC84AED]",
+      "body": "Dear Alex Johnson,\n\nYour travel booking has been confirmed!\n\nBooking ID   : 2DC84AED\nType         : Flight\nReference    : FL007\nTotal Cost   : USD 890.0\nBooked At    : 2026-07-02T13:43:25.408883\n\nThank you for using Internova Travel.\nSafe travels!\n\n\u2013 Internova Travel Team",
+      "sent_at": "2026-07-02 13:43:25.441358",
+      "status": "simulated"
+    },
+    {
+      "notification_id": "B05E8CEC",
+      "booking_id": "B4E3D2E4",
+      "traveler_id": "USR001",
+      "traveler_email": "alex.johnson@internova.ai",
+      "subject": "Booking Confirmation \u2013 Car Rental [B4E3D2E4]",
+      "body": "Dear Alex Johnson,\n\nYour travel booking has been confirmed!\n\nBooking ID   : B4E3D2E4\nType         : Car Rental\nReference    : CR006\nTotal Cost   : USD 300.0\nBooked At    : 2026-07-02T13:43:30.967012\n\nThank you for using Internova Travel.\nSafe travels!\n\n\u2013 Internova Travel Team",
+      "sent_at": "2026-07-02 13:43:30.993048",
+      "status": "simulated"
+    },
+    {
+      "notification_id": "FF9F548F",
+      "booking_id": "A3392C58",
+      "traveler_id": "USR001",
+      "traveler_email": "alex.johnson@internova.ai",
+      "subject": "Booking Confirmation \u2013 Flight [A3392C58]",
+      "body": "Dear Alex Johnson,\n\nYour travel booking has been confirmed!\n\nBooking ID   : A3392C58\nType         : Flight\nReference    : FL009\nTotal Cost   : USD 820.0\nBooked At    : 2026-07-02T13:44:23.261311\n\nThank you for using Internova Travel.\nSafe travels!\n\n\u2013 Internova Travel Team",
+      "sent_at": "2026-07-02 13:44:23.286770",
+      "status": "simulated"
+    }
+  ]
+}

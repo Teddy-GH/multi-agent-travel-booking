@@ -1,0 +1,21 @@
+{
+  "id": "USR001",
+  "name": "Alex Johnson",
+  "email": "alex.johnson@internova.ai",
+  "department": "Engineering",
+  "role": "Senior Engineer",
+  "cost_center": "CC-ENG-042",
+  "travel_tier": "standard",
+  "preferences": {
+    "seat": "aisle",
+    "meal": "vegetarian",
+    "hotel_amenity": "gym"
+  },
+  "loyalty_programs": {
+    "airlines": ["EK-9823451", "DL-5512934"],
+    "hotels": ["HH-7734512"]
+  },
+  "policy_id": "POL_STANDARD",
+  "manager_email": "sarah.manager@internova.ai",
+  "approved_destinations": ["domestic", "international"]
+}

@@ -1,0 +1,100 @@
+{
+  "itineraries": [
+    {
+      "itinerary_id": "0250A9F1",
+      "booking_id": "6DB8E5F9",
+      "trace_id": "C11C8049",
+      "traveler_id": "USR001",
+      "item_type": "flight",
+      "item_id": "FL001",
+      "item_summary": "Emirates EK201 \u2013 JFK \u2192 DXB",
+      "confirmed_price": 780.0,
+      "currency": "USD",
+      "created_at": "2026-07-01 20:23:42.834937"
+    },
+    {
+      "itinerary_id": "CCE8B10B",
+      "booking_id": "2FD57068",
+      "trace_id": "EC55733C",
+      "traveler_id": "USR001",
+      "item_type": "flight",
+      "item_id": "FL004",
+      "item_summary": "Air France AF011 \u2013 JFK \u2192 CDG",
+      "confirmed_price": 520.0,
+      "currency": "USD",
+      "created_at": "2026-07-02 13:29:35.646603"
+    },
+    {
+      "itinerary_id": "FB4C4103",
+      "booking_id": "DEFA9626",
+      "trace_id": "EC55733C",
+      "traveler_id": "USR001",
+      "item_type": "car",
+      "item_id": "CR004",
+      "item_summary": "Europcar Peugeot 208 (5 days)",
+      "confirmed_price": 275.0,
+      "currency": "USD",
+      "created_at": "2026-07-02 13:30:56.911175"
+    },
+    {
+      "itinerary_id": "F1B1C69D",
+      "booking_id": "EF1A2FB3",
+      "trace_id": "B3576801",
+      "traveler_id": "USR001",
+      "item_type": "hotel",
+      "item_id": "HT008",
+      "item_summary": "Shinjuku Granbell Hotel, Tokyo (5 nights)",
+      "confirmed_price": 650.0,
+      "currency": "USD",
+      "created_at": "2026-07-02 13:43:09.676535"
+    },
+    {
+      "itinerary_id": "BCD32EE0",
+      "booking_id": "1B1E2FA6",
+      "trace_id": "B3576801",
+      "traveler_id": "USR001",
+      "item_type": "car",
+      "item_id": "CR006",
+      "item_summary": "Toyota Rent a Car Toyota Aqua Hybrid (5 days)",
+      "confirmed_price": 300.0,
+      "currency": "USD",
+      "created_at": "2026-07-02 13:43:19.537097"
+    },
+    {
+      "itinerary_id": "F1152EF3",
+      "booking_id": "2DC84AED",
+      "trace_id": "B3576801",
+      "traveler_id": "USR001",
+      "item_type": "flight",
+      "item_id": "FL007",
+      "item_summary": "Japan Airlines JL006 \u2013 JFK \u2192 NRT",
+      "confirmed_price": 890.0,
+      "currency": "USD",
+      "created_at": "2026-07-02 13:43:25.411585"
+    },
+    {
+      "itinerary_id": "0C7C2A28",
+      "booking_id": "B4E3D2E4",
+      "trace_id": "B3576801",
+      "traveler_id": "USR001",
+      "item_type": "car",
+      "item_id": "CR006",
+      "item_summary": "Toyota Rent a Car Toyota Aqua Hybrid (5 days)",
+      "confirmed_price": 300.0,
+      "currency": "USD",
+      "created_at": "2026-07-02 13:43:30.968814"
+    },
+    {
+      "itinerary_id": "4BF35B48",
+      "booking_id": "A3392C58",
+      "trace_id": "0EBC47DD",
+      "traveler_id": "USR001",
+      "item_type": "flight",
+      "item_id": "FL009",
+      "item_summary": "Delta DL295 \u2013 JFK \u2192 NRT",
+      "confirmed_price": 820.0,
+      "currency": "USD",
+      "created_at": "2026-07-02 13:44:23.263245"
+    }
+  ]
+}

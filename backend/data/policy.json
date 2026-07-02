@@ -1,0 +1,38 @@
+{
+  "policy_id": "POL_STANDARD",
+  "policy_name": "Standard Travel Policy",
+  "version": "2026.1",
+  "effective_date": "2026-01-01",
+  "rules": {
+    "flight": {
+      "max_price_domestic": 600.00,
+      "max_price_international": 1200.00,
+      "allowed_cabins": ["economy"],
+      "preferred_airlines": ["Delta", "United", "Emirates"],
+      "max_stops": 2,
+      "advance_booking_days": 7,
+      "refundable_required": false
+    },
+    "hotel": {
+      "max_price_per_night_domestic": 200.00,
+      "max_price_per_night_international": 350.00,
+      "allowed_ratings_min": 3.0,
+      "preferred_chains": ["Hilton", "Marriott", "Rove", "Hyatt"],
+      "max_nights": 14,
+      "breakfast_required": false
+    },
+    "car": {
+      "max_daily_rate": 100.00,
+      "allowed_types": ["economy", "compact", "mid-size", "suv"],
+      "preferred_providers": ["Hertz", "Alamo", "Enterprise"],
+      "insurance_required": true,
+      "luxury_allowed": false
+    }
+  },
+  "override": {
+    "allowed": true,
+    "requires_manager_approval": true,
+    "approval_email": "sarah.manager@internova.ai"
+  },
+  "currency": "USD"
+}
