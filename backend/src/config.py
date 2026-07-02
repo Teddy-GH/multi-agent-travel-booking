@@ -9,7 +9,7 @@ class Settings(BaseSettings):
     DATA_DIR: str = "./data"
     LOG_LEVEL: str = "INFO"
     FRONTEND_URLS: str = "http://localhost:5173,http://localhost:3000"
-    API_BASE_URL: str = "http://localhost:8000"
+    API_BASE_URL: str = "https://multi-agent-travel-booking-kiqu.vercel.app"
 
     @property
     def data_path(self) -> Path:
